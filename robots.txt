@@ -1,2 +1,5 @@
 User-agent: *
-Disallow: /
+Allow: /
+Disallow: /api/
+Disallow: /mail/
+Sitemap: https://claudiaconen.com/sitemap.xml
